@@ -7,6 +7,8 @@ My Python solutions to [Rosalind](https://rosalind.info) bioinformatics problems
 | Problem | Topic | File |
 |---|---|---|
 | [DNA](https://rosalind.info/problems/dna/) | Counting DNA nucleotides | dna.py |
+| [RNA](https://rosalind.info/problems/rna/) | Transcribing DNA into RNA | rna.py |
+
 
 ## How to run
 
